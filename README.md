@@ -1,4 +1,4 @@
-Public Repository · Learning & Practice
+ Learning & Practice
 
 Description:
 
