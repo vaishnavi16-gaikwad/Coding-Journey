@@ -25,3 +25,15 @@ class Codechef {
 }
 
  
+
+ 4:- You have a couple of typos in your print statement:
+
+
+class Codechef
+{
+	public static void main (String[] args)
+	{
+        System.out.println("Learn Coding on CodeChef");
+      
+	}
+}
