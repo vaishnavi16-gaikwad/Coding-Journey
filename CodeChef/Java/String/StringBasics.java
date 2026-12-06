@@ -14,3 +14,14 @@ Output:- CodeChef
 2:-  How can you print the result of 6 divided by 2?
 
  OP:- System.out.println(6 / 2);
+
+
+ 3:- Print "Learn Coding on CodeChef" to the console.
+
+class Codechef
+{
+	public static void main (String[] args)
+	{
+       System.out.println("Learn Coding on CodeChef");
+	}
+}
