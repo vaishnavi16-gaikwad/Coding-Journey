@@ -9,3 +9,8 @@ public Class Main{
 }
 
 Output:- CodeChef
+
+
+2:-  How can you print the result of 6 divided by 2?
+
+ OP:- System.out.println(6 / 2);
