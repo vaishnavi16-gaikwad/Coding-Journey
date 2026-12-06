@@ -25,3 +25,17 @@ class Codechef
        System.out.println("Learn Coding on CodeChef");
 	}
 }
+
+
+
+4:- Guess the Output - String operations
+What does the following code print?
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Code" + "Chef");
+    }
+}
+
+
+output:  CodeChef
