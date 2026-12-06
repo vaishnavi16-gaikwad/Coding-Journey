@@ -39,3 +39,8 @@ public class Main {
 
 
 output:  CodeChef
+
+
+5:- To print 5 5 with a space in between on a single line, you need to concatenate the numbers with a space string.
+
+System.out.println(5 + " " + 5);
