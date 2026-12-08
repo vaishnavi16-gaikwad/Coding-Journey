@@ -22,3 +22,31 @@ Output:-  class Codechef {
         System.out.println("Java is fun");
     }
 }
+
+
+2:- class Codechef {
+    Public static void Main(String[] args) {  
+        System.out.println("Java Program");
+    }
+}
+
+
+output :- Compilation error due to incorrect capitalization of Public and Main.
+
+
+
+3:- Expected Output:
+My name is John.
+My favorite color is Blue.My favorite hobby is Reading.    
+
+
+
+output:- 
+class Codechef {
+    public static void main(String[] args) {
+
+        System.out.println("My name is John");
+        System.out.println("My favorite color is Blue.My favorite hobby is Reading.");
+
+    }
+}
